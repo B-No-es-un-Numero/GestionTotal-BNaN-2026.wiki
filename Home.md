@@ -1,0 +1,2 @@
+Esta es la wiki oficial del proyecto Gestión Total para los espacios curriculares Proyecto Integrador II y Módulo Programador Web.
+Aquí se registran todos los acuerdos y avances que el equipo logra con cada sprint. 
