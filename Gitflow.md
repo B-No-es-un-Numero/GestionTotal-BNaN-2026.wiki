@@ -12,12 +12,7 @@ Se crean desde develop y vuelven a develop mediante pull request.
 ### Tipos y convención de nombres
 Formato general: tipo/scope-id:detalle_breve
 - Tipos admitidos:
-feature: nuevas funcionalidades
-fix: corrección de bugs
-hotfix: correcciones urgentes en producción (nacen de main)
-refactor: cambios internos sin alterar comportamiento
-chore: tareas técnicas (configuración, tooling)
-docs: documentación
+"feature" (nuevas funcionalidades), "fix" (corrección de bugs), "hotfix" (correcciones urgentes en producción, nacen de main), "refactor" (cambios internos sin alterar comportamiento), "chore" (tareas técnicas, configuración, tooling), "docs" (documentación).
 - Scope: backend | frontend | docs (según aplique)
 - Id: Número identificador de la US o ticket.
 - Detalle: descripción corta, separada por guiones o guion bajo.
