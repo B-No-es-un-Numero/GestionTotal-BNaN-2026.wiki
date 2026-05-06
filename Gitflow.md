@@ -10,7 +10,7 @@ develop: rama de integración. Acumula funcionalidades terminadas y validadas. B
 Se crean desde develop y vuelven a develop mediante pull request. 
 
 ### Tipos y convención de nombres
-Formato general: <tipo>/<scope>-<id>:<detalle_breve>
+Formato general: tipo/scope-id:detalle_breve
 - Tipos admitidos:
 feature: nuevas funcionalidades
 fix: corrección de bugs
