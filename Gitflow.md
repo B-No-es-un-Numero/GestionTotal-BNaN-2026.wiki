@@ -16,10 +16,7 @@ Formato general: tipo/scope-id:detalle_breve
 - Scope: backend | frontend | docs (según aplique)
 - Id: Número identificador de la US o ticket.
 - Detalle: descripción corta, separada por guiones o guion bajo.
-- Ejemplo adoptado:
---- feature/backend-HU-23:crear_cliente 
---- fix/frontend-HU-12:error_login
---- refactor/fullstack-T-8:optimizar_queries
+- Ejemplo adoptado: feature/backend-23:crear_cliente ; fix/frontend-12:error_login ; docs/docs-18:modificación_readme
 
 
 ## Flujo de trabajo
