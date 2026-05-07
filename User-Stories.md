@@ -223,7 +223,6 @@ Story points: 3.
 
 ---
 
-```md id="icjlwm"
 ## US-17. Eliminar empresa.
 “Como Usuario, quiero eliminar una empresa, para evitar mantener registros innecesarios o inválidos.”
 
