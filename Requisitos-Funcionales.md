@@ -1,42 +1,42 @@
 ## Login y manejo de usuarios
 
-RF01. El sistema debe permitir el registro de nuevos usuarios mediante formulario de alta.
+* RF01. El sistema debe permitir el registro de nuevos usuarios mediante formulario de alta.
 Prioridad: Must.
 Actor: Usuario.
 Criterio de aceptación: El usuario queda registrado si los datos son válidos y únicos.
-RF02. El sistema debe validar obligatoriedad, formato y unicidad de datos de usuario durante el registro.
+* RF02. El sistema debe validar obligatoriedad, formato y unicidad de datos de usuario durante el registro.
 Prioridad: Must.
 Actor: Sistema.
 Criterio de aceptación: El sistema informa errores y bloquea registros inválidos.
-RF03. El sistema debe permitir el inicio de sesión mediante credenciales válidas.
+* RF03. El sistema debe permitir el inicio de sesión mediante credenciales válidas.
 Prioridad: Must.
 Actor: Usuario.
 Criterio de aceptación: El acceso se concede únicamente con credenciales correctas.
-RF04. El sistema debe impedir el acceso de usuarios deshabilitados.
+* RF04. El sistema debe impedir el acceso de usuarios deshabilitados.
 Prioridad: Must.
 Actor: Sistema.
 Criterio de aceptación: Usuarios deshabilitados no pueden autenticarse.
-RF05. El sistema debe mantener sesiones autenticadas para acceder a funcionalidades restringidas.
+* RF05. El sistema debe mantener sesiones autenticadas para acceder a funcionalidades restringidas.
 Prioridad: Must.
 Actor: Sistema.
 Criterio de aceptación: El usuario autenticado puede acceder a recursos protegidos.
-RF06. El sistema debe permitir que un usuario edite su información personal.
+* RF06. El sistema debe permitir que un usuario edite su información personal.
 Prioridad: Must.
 Actor: Usuario.
 Criterio de aceptación: Los cambios válidos se almacenan correctamente.
-RF07. El sistema debe validar datos ingresados durante la edición de usuario.
+* RF07. El sistema debe validar datos ingresados durante la edición de usuario.
 Prioridad: Must.
 Actor: Sistema.
 Criterio de aceptación: No se permiten datos inválidos o duplicados.
-RF08. El sistema debe permitir que administradores modifiquen roles de usuarios.
+* RF08. El sistema debe permitir que administradores modifiquen roles de usuarios.
 Prioridad: Must.
 Actor: Administrador.
 Criterio de aceptación: El rol seleccionado se actualiza correctamente.
-RF09. El sistema debe restringir la modificación de roles únicamente a administradores.
+* RF09. El sistema debe restringir la modificación de roles únicamente a administradores.
 Prioridad: Must.
 Actor: Sistema.
 Criterio de aceptación: Usuarios sin permisos no acceden a dicha operación.
-RF10. El sistema debe permitir la deshabilitación lógica de usuarios.
+* RF10. El sistema debe permitir la deshabilitación lógica de usuarios.
 Prioridad: Must.
 Actor: Administrador.
 Criterio de aceptación: El usuario queda marcado como deshabilitado.
