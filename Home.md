@@ -10,8 +10,8 @@ Se especifican consideraciones del backend [aquí](https://github.com/B-No-es-un
 ### **Gitflow** ###
 Desde [aquí](https://github.com/B-No-es-un-Numero/BNaN-2026/wiki/Gitflow) se puede conocer el acuerdo sobre manejo de ramas con el cual trabaja el equipo de desarrollo.
 
-### **Requerimientos funcionales** ###
-[Aquí](https://github.com/B-No-es-un-Numero/BNaN-2026/wiki/Requisitos-Funcionales) se encuentran todos los Requisitos Funcionales trabajados hasta la fecha.
+### **Requerimientos funcionales y no funcionales** ###
+[Aquí](https://github.com/B-No-es-un-Numero/BNaN-2026/wiki/Requisitos-Funcionales) se encuentran todos los Requisitos Funcionales y no funcionales trabajados hasta la fecha.
 
 ### **Historias de usuario** ###
 [Aquí](https://github.com/B-No-es-un-Numero/BNaN-2026/wiki/User-Stories) se encuentran todas las historias de usuario trabajadas hasta la fecha.
