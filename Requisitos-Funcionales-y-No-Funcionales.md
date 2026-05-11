@@ -1,3 +1,4 @@
+# REQUISITOS FUNCIONALES
 ## Login y manejo de usuarios
 * RF01. El sistema debe permitir el registro de nuevos usuarios mediante formulario de alta.
 Prioridad: Must.
@@ -187,3 +188,31 @@ Criterio de aceptación: El contenido mantiene usabilidad y visualización corre
 Prioridad: Could.
 Actor: Usuario.
 Criterio de aceptación: La sección se visualiza correctamente desde la navegación.
+
+
+# REQUISITOS NO FUNCIONALES
+* RNF-01 | Rendimiento de tiempo de respuesta | Rendimiento (ISO 25010) |
+Descripción: El sistema debe responder a las solicitudes de consulta en un tiempo menor o igual a 2 segundos en el 90% de los casos, bajo una carga de hasta 20 usuarios concurrentes en condiciones normales de operación. |
+Métrica: Porcentaje de solicitudes con tiempo de respuesta ≤ 2s medido sobre el total de requests en un test de carga. |
+Prioridad: Alta. |
+Método de verificación: Pruebas de rendimiento mediante herramientas de stress/load testing, midiendo latencia p95/p90. |
+* RNF-02 | Disponibilidad del sistema | Disponibilidad (ISO 25010) |
+Descripción: El sistema debe garantizar una disponibilidad mínima del 99% durante el horario laboral definido (lunes a viernes de 08:00 a 20:00), excluyendo ventanas de mantenimiento programadas. |
+Métrica: Porcentaje de uptime mensual dentro del horario laboral. |
+Prioridad: Alta. |
+Método de verificación: Monitoreo continuo con herramientas de observabilidad (uptime monitoring, logging de disponibilidad), con auditoría de registros. |
+* RNF-03 | Autenticación y autorización de usuarios | Seguridad (ISO 25010) |
+Descripción: El sistema debe permitir acceso únicamente a usuarios autenticados pertenecientes a la organización, implementando autenticación con hashing de contraseñas y control de acceso basado en roles. |
+Métrica: 0 accesos no autorizados detectados en pruebas; cumplimiento de hashing. |
+Prioridad: Alta. |
+Método de verificación: Auditoría de seguridad, revisión de implementación de autenticación y pruebas de penetración basadas en OWASP Top 10. |
+* RNF-04 | Compatibilidad de navegadores | Compatibilidad (ISO 25010) |
+Descripción: El sistema debe funcionar correctamente en las versiones especificadas de navegadores objetivo: Google Chrome v147 o superior y Mozilla Firefox v150 o superior, sin pérdida de funcionalidad crítica. |
+Métrica: Porcentaje de casos de uso críticos ejecutables correctamente (100% en navegadores soportados). |
+Prioridad: Media. |
+Método de verificación: Pruebas manuales y automatizadas de compatibilidad en los navegadores definidos. |
+* RNF-05 | Responsividad de la interfaz | Usabilidad (ISO 25010) |
+Descripción: La interfaz debe adaptarse correctamente a resoluciones de dispositivos móviles y de escritorio, garantizando usabilidad conforme a principios de diseño responsive. |
+Métrica: Cumplimiento del 100% de los puntos de quiebre definidos (breakpoints) sin desbordes ni pérdida de funcionalidad. |
+Prioridad: Alta. |
+Método de verificación: Pruebas de interfaz en distintos dispositivos físicos y emuladores, incluyendo validación con herramientas de inspección responsiva (DevTools). |
