@@ -4,6 +4,9 @@ Aquí se registran todos los acuerdos y avances que el equipo logra con cada spr
 ### **Documento inicial del proyecto** ###
 Desde [aquí](https://docs.google.com/document/d/1fRECcmmsum6uZzUrU-YYKPl7DIBUYYHPoSA8BmNgO78/edit?usp=sharing) se puede acceder al documento incial del proyecto (Desarrollo de Software, Módulo Programador web).
 
+### **Consideraciones del backend** ###
+Se especifican consideraciones del backend [aquí](https://github.com/B-No-es-un-Numero/GestionTotal-BNaN-2026/wiki/Consideraciones-de-backend) , con el fin de explicitar decisiones realizadas en la actual entrega (Programación II, Módulo Programador web).
+
 ### **Gitflow** ###
 Desde [aquí](https://github.com/B-No-es-un-Numero/BNaN-2026/wiki/Gitflow) se puede conocer el acuerdo sobre manejo de ramas con el cual trabaja el equipo de desarrollo.
 
