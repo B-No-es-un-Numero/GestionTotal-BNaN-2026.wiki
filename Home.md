@@ -16,6 +16,10 @@ Desde [aquí](https://github.com/B-No-es-un-Numero/BNaN-2026/wiki/Gitflow) se pu
 ### **Historias de usuario** ###
 [Aquí](https://github.com/B-No-es-un-Numero/BNaN-2026/wiki/User-Stories) se encuentran todas las historias de usuario trabajadas hasta la fecha.
 
+### **Seguimiento general del proyecto** ###
+El equipo cuenta con dos tableros donde se plasman las diferentes tareas, sus criterios de aceptación, asignados y demás datos de importancia. El aquí presente en github (Github Projects asociado a este repositorio) es meramente ilustrativo, a pedido de Desarrollo de Software (Módulo Programador web). Será actualizado para entregas, pero no es el de uso cotidiano del equipo. 
+Para acceder al tablero de uso cotidiano, [en Jira](https://melibruve.atlassian.net/jira/software/projects/SCRUM/boards/1?visitedUserSeg=true) se puede ver el avance. A pesar de la configuración de lectura ya actualizada, puede que Jira requiera solicitud de permiso por parte de usuarios ajenos al equipo de desarrollo. En dicho caso, favor de comunicarse con algún miembro del equipo y proveer una dirección de email para este fin.
+
 ### **Avances del proyecto (weeklies)**
  - [1° reunión](https://github.com/B-No-es-un-Numero/BNaN-2026/wiki/1%C2%B0-reuni%C3%B3n-%E2%80%90-08-04-2026)
  - [2° reunión](https://github.com/B-No-es-un-Numero/BNaN-2026/wiki/2%C2%B0-reuni%C3%B3n-%E2%80%90-15-04-2026)
