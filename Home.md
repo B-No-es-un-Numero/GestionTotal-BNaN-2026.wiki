@@ -7,6 +7,9 @@ Desde [aquí](https://docs.google.com/document/d/1fRECcmmsum6uZzUrU-YYKPl7DIBUYY
 ### **Consideraciones del backend** ###
 Se especifican consideraciones del backend [aquí](https://github.com/B-No-es-un-Numero/GestionTotal-BNaN-2026/wiki/Consideraciones-de-backend) , con el fin de explicitar decisiones realizadas en la actual entrega (Programación II, Módulo Programador web).
 
+### **Consideraciones del frontend** ###
+Se especifican consideraciones del frontend[aquí](https://github.com/B-No-es-un-Numero/GestionTotal-BNaN-2026/wiki/Consideraciones-de-frontend) , con el fin de facilitar la visualización de las distintas vistas, mientras el flujo y la conexión con backend no se encuentren por completo desarrollados.(Programación Web II, Módulo Programador web).
+
 ### **Gitflow** ###
 Desde [aquí](https://github.com/B-No-es-un-Numero/BNaN-2026/wiki/Gitflow) se puede conocer el acuerdo sobre manejo de ramas con el cual trabaja el equipo de desarrollo.
 
