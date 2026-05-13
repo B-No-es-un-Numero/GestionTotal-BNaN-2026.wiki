@@ -11,3 +11,7 @@ Partiendo de la URL raíz "http://localhost:4200/", pueden verse:
 * Form reactivo para crear/editar cliente: http://localhost:4200/dashboard/clientes-form/juan1@gmail.com
 * Dashboard de administrador, con vista de usuarios: http://localhost:4200/dashboard/usuarios
 * Tanto detalle del usuario como form de creación y edición fueron generados como modals. En el futuro, esto aplicará a todo proceso de creación/edición.
+
+Para visualizar ambos dashboard, se puede ingresar con los siguientes correos, con cualquier contraseña:
+- admin@test.com
+- user@test.com
