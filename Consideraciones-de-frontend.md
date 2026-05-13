@@ -5,7 +5,7 @@ Partiendo de la URL raíz "http://localhost:4200/", pueden verse:
 * Landing page: http://localhost:4200/#inicio o simplemente "http://localhost:4200/".
 * Login: http://localhost:4200/iniciar-sesion
 * Nuestro equipo: http://localhost:4200/about
-* Integrantes individuales del equipo: http://localhost:4200/about/{id} , donde id es de 1 a 5 (el flujo está funcionando correctamente).
+* Integrantes individuales del equipo: http://localhost:4200/about/:id , donde id es de 1 a 5 (el flujo está funcionando correctamente).
 * Dashboard de Usuario, con vista de clientes: http://localhost:4200/dashboard/clientes
 * Detalle de un cliente específico: http://localhost:4200/dashboard/clientes-detalle/juan1@gmail.com (el flujo está funcionando correctamente, siempre al mismo cliente).
 * Form reactivo para crear/editar cliente: http://localhost:4200/dashboard/clientes-form/juan1@gmail.com
