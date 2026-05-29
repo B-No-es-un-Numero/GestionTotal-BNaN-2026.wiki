@@ -29,3 +29,5 @@ Para acceder al tablero de uso cotidiano, [en Jira](https://melibruve.atlassian.
  - [3° reunión](https://github.com/B-No-es-un-Numero/BNaN-2026/wiki/3%C2%B0-Reuni%C3%B3n-%E2%80%90-20-04-2026)
  - [4° reunión](https://github.com/B-No-es-un-Numero/BNaN-2026/wiki/4%C2%B0-Reuni%C3%B3n-%E2%80%90-29-04-2026)
  - [5° reunión](https://github.com/B-No-es-un-Numero/BNaN-2026/wiki/5%C2%B0-Reuni%C3%B3n-%E2%80%90-06-05-2026)
+ - [6° reunión](https://github.com/B-No-es-un-Numero/GestionTotal-BNaN-2026/wiki/6%C2%B0-Reuni%C3%B3n-%E2%80%90-19-05-2026)
+ - [7° reunión](https://github.com/B-No-es-un-Numero/GestionTotal-BNaN-2026/wiki/7%C2%B0-Reuni%C3%B3n-%E2%80%90-27-05-2026)
