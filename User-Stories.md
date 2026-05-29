@@ -374,4 +374,102 @@ Criterios de aceptación (Gherkin / BDD):
 
 Prioridad: Baja.  
 Story points: 1.
+
+
+---
+
+## US-28. Ver listado de empresas.
+“Como Usuario, quiero visualizar el listado de empresas registradas, para consultar las empresas disponibles en el sistema previo asignar una al cliente.”
+
+Criterios de aceptación (Gherkin / BDD):
+* Dado que me encuentro registrado, cuando ingreso al listado, entonces el sistema muestra todas las empresas registradas disponibles.
+* Dado que existen múltiples empresas registradas, cuando visualizo el listado, entonces el sistema presenta correctamente la información resumida de cada empresa.
+* Dado que no existen empresas registradas, cuando accedo al listado, entonces el sistema informa que no hay datos disponibles para mostrar.
+
+Prioridad: Media.
+Story points: 3.
+
+---
+
+## US-29. Filtrar empresas.
+“Como Usuario, quiero filtrar empresas según distintos criterios, para localizar rápidamente la información deseada.”
+
+Criterios de aceptación (Gherkin / BDD):
+* Dado que accedo al listado de empresas, cuando aplico filtros válidos (nombre, email, estado, cliente u otros atributos), entonces el sistema muestra únicamente las empresas coincidentes.
+* Dado que no existen coincidencias para el filtro aplicado, cuando ejecuto la búsqueda, entonces el sistema no muestra resultados.
+* Dado que retiro los filtros aplicados, cuando actualizo el listado, entonces el sistema vuelve a mostrar todas las empresas registradas.
+
+Prioridad: Media.
+Story points: 5.
+
+---
+
+## US-30. Visualizar página de error 404.
+“Como Usuario, quiero ser redirigido a una pantalla de error clara cuando intento acceder a una ruta inexistente o no autorizada, para comprender la situación y regresar fácilmente al sistema.”
+
+Criterios de aceptación (Gherkin / BDD):
+* Dado que navego dentro de la aplicación, cuando ingreso o accedo a una ruta inexistente o inválida, entonces el sistema redirige automáticamente a la pantalla de Error 404.
+* Dado que accedo a una ruta no autorizada o no disponible, cuando el sistema no puede resolver correctamente la navegación, entonces se muestra un mensaje claro indicando que la página no se encuentra disponible.
+* Dado que visualizo la pantalla de Error 404, cuando interactúo con las opciones disponibles, entonces el sistema permite regresar de forma segura a la pantalla principal o dashboard.
+* Dado que accedo a la pantalla de Error 404 desde distintos dispositivos o tamaños de pantalla, cuando visualizo el contenido, entonces el sistema presenta correctamente la interfaz de forma responsiva.
+
+Prioridad: Media.
+Story points: 3.
+
+---
+
+## US-31. Navegar a módulos desde el menú lateral.
+“Como Usuario, quiero visualizar accesos a las vistas de tareas y empresas en el menú lateral, para navegar rápidamente entre las distintas secciones del sistema.”
+
+Criterios de aceptación (Gherkin / BDD):
+* Dado que inicio sesión correctamente en el sistema, cuando visualizo el menú lateral de navegación, entonces el sistema muestra las opciones de “Tareas” y “Empresas” con sus respectivos textos e iconos.
+* Dado que accedo al menú lateral desde distintos dispositivos o tamaños de pantalla, cuando visualizo las opciones disponibles, entonces el sistema presenta correctamente la interfaz de manera responsiva.
+* Dado que me encuentro navegando dentro de la aplicación, cuando selecciono la opción de “Tareas” o “Empresas”, entonces el sistema redirige correctamente al módulo correspondiente sin recargar la página.
+* Dado que accedo a una vista desde el menú lateral, cuando la navegación se completa correctamente, entonces el sistema resalta visualmente la opción activa seleccionada.
+
+Prioridad: Media.
+Story points: 3.
+
+---
+
+## US-32. Visualizar interfaz responsiva en dispositivos móviles.
+“Como Usuario, quiero que las tablas y formularios del sistema se adapten correctamente a pantallas pequeñas, para gestionar la información cómodamente desde dispositivos móviles o tablets.”
+
+Criterios de aceptación (Gherkin / BDD):
+* Dado que accedo a los listados del sistema desde un dispositivo móvil o una pantalla reducida, cuando visualizo tablas de datos, entonces el sistema mantiene correctamente la estructura visual sin cortar información ni romper el diseño.
+* Dado que visualizo tablas de datos en pantallas pequeñas, cuando navego por la información, entonces el sistema permite consultar los registros mediante desplazamiento horizontal o adaptación visual equivalente.
+* Dado que accedo a formularios de creación o edición desde un dispositivo móvil, cuando interactúo con campos y botones, entonces el sistema organiza correctamente los elementos en disposición vertical y legible.
+* Dado que utilizo formularios desde una pantalla táctil, cuando interactúo con la interfaz, entonces el sistema presenta botones y controles accesibles sin necesidad de ampliar manualmente la vista.
+
+Prioridad: Media.
+Story points: 5.
+
+---
+
+## US-33. Visualizar indicadores de carga con estructuras visuales (Skeleton).
+“Como Usuario, quiero visualizar estructuras de carga mientras el sistema obtiene información del servidor, para comprender que la aplicación continúa procesando mi solicitud.”
+
+Criterios de aceptación (Gherkin / BDD):
+* Dado que accedo a un listado del sistema y la información aún se encuentra en proceso de carga, cuando la pantalla se renderiza, entonces el sistema muestra estructuras visuales (Skeleton) simulando filas y columnas de datos.
+* Dado que la información del listado es obtenida correctamente desde el servidor, cuando la carga finaliza, entonces el sistema reemplaza automáticamente dichas estructuras visuales (Skeleton) por los datos reales correspondientes.
+* Dado que accedo a un formulario de edición y los datos aún no fueron recuperados desde el backend, cuando visualizo la interfaz, entonces el sistema muestra estructuras visuales (Skeletons) en campos, etiquetas y botones del formulario.
+* Dado que el sistema continúa esperando la respuesta del servidor, cuando las estructuras visuales (Skeletons) permanecen visibles, entonces el usuario no puede interactuar prematuramente con campos incompletos o vacíos.
+
+Prioridad: Media.
+Story points: 3.
+
+---
+
+## US-34. Visualizar notificaciones de error del servidor.
+“Como Usuario, quiero recibir notificaciones claras cuando ocurre un error en el servidor, para comprender por qué no pudo completarse una operación.”
+
+Criterios de aceptación (Gherkin / BDD):
+* Dado que realizo una operación dentro del sistema, cuando el servidor devuelve un error inesperado, entonces el sistema captura correctamente la falla sin interrumpir el funcionamiento de la aplicación.
+* Dado que ocurre un error al solicitar o persistir información, cuando se detecta la respuesta fallida, entonces el sistema muestra una notificación visual informando el problema al usuario.
+* Dado que el sistema presenta una notificación de error, cuando visualizo el mensaje, entonces la información se muestra de forma clara y comprensible.
+* Dado que ocurre un error en una operación específica, cuando la aplicación permanece activa, entonces el usuario puede continuar navegando o realizando nuevas acciones sin necesidad de recargar la página.
+
+Prioridad: Media.
+Story points: 3.
+
 ```
