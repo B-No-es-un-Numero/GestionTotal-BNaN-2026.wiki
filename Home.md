@@ -2,7 +2,7 @@ Esta es la wiki oficial del proyecto Gestión Total para los espacios curricular
 Aquí se registran todos los acuerdos y avances que el equipo logra con cada sprint. 
 
 ### **ABP y Poster** ##
-[ABP Módulo Programador Web]: (https://docs.google.com/document/d/1FovoKPlC3-SAZ-eTM2Sd_eh4KnGAkLp2/edit?usp=sharing&ouid=106423606528450084289&rtpof=true&sd=true)
+[ABP Módulo Programador Web.](https://docs.google.com/document/d/1FovoKPlC3-SAZ-eTM2Sd_eh4KnGAkLp2/edit?usp=sharing&ouid=106423606528450084289&rtpof=true&sd=true)
 
 ### **Documento inicial del proyecto** ###
 Desde [aquí](https://docs.google.com/document/d/1fRECcmmsum6uZzUrU-YYKPl7DIBUYYHPoSA8BmNgO78/edit?usp=sharing) se puede acceder al documento incial del proyecto (Desarrollo de Software, Módulo Programador web).
