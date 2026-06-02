@@ -1,17 +1,9 @@
-En el momento actual del desarrollo, no todas las vistas son accesibles desde el flujo de usuario. Por ello, brindamos en este documento las urls desde las cuales se puede acceder, una vez el proyecto esté siendo ejecutado localmente.
-Asimismo, al no haberse consolidado aún la conexión a backend, los datos presentados están fijos en capa ts de los componentes.
+Actualización a final del sprint 2.
 
-Partiendo de la URL raíz "http://localhost:4200/", pueden verse:
-* Landing page: http://localhost:4200/#inicio o simplemente "http://localhost:4200/".
-* Login: http://localhost:4200/iniciar-sesion
-* Nuestro equipo: http://localhost:4200/about
-* Integrantes individuales del equipo: http://localhost:4200/about/:id , donde id es de 1 a 5 (el flujo está funcionando correctamente).
-* Dashboard de Usuario, con vista de clientes: http://localhost:4200/dashboard/clientes
-* Detalle de un cliente específico: http://localhost:4200/dashboard/clientes-detalle/juan1@gmail.com (el flujo está funcionando correctamente, siempre al mismo cliente).
-* Form reactivo para crear/editar cliente: http://localhost:4200/dashboard/clientes-form/juan1@gmail.com
-* Dashboard de administrador, con vista de usuarios: http://localhost:4200/dashboard/usuarios
-* Tanto detalle del usuario como form de creación y edición fueron generados como modals. En el futuro, esto aplicará a todo proceso de creación/edición.
+En el momento actual del desarrollo, todas las vistas son accesibles desde el flujo de usuario pero -como se indica en readme.md- todavía es necesario que se levante el servidor backend local, ya que no se encuentra desplegado. La conexión a los endpoints funciona exitosamente, por lo que hay persistencia en los datos ingresados y posibilidad de consulta en tiempo real.
 
-Para visualizar ambos dashboard, se puede ingresar con los siguientes correos, con cualquier contraseña:
-- admin@test.com
-- user@test.com
+Partiendo de la URL raíz "http://localhost:4200/", pueden verse sin haber ingresado al sistema las páginas de **Landing** (http://localhost:4200/#inicio o simplemente "http://localhost:4200/"), **Register** y **Login**, así como Nuestro equipo (http://localhost:4200/about) e **integrantes individuales** (http://localhost:4200/about/:id , donde id es de 1 a 5 o haciendo click, ya que el flujo funciona correctamente).
+
+Las otras vistas requieren de autenticación en el sistema. **Dashboard de Usuario** posee **vistas de clientes** (http://localhost:4200/dashboard/clientes), **tareas** y **empresas**, mientras que **Dashboard de administrador** posee, además de las anteriores, **vista de usuarios** (http://localhost:4200/dashboard/usuarios).
+
+Se han implementado Forms reactivos para crear/editar un cliente (http://localhost:4200/dashboard/clientes-form/juan1@gmail.com), así como usuarios, tareas y empresas. Fue decisión del equipo de desarrollo que dichos formularios y la lectura del detalle de los registros se realizara en todos los casos a través de modals, para mantener mayor claridad en contexto visual y por la percepción general UX de que éstos son menos disruptivos para acciones cortas (revisión datos de rutina, completar formularios breves).
