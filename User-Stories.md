@@ -472,4 +472,48 @@ Criterios de aceptación (Gherkin / BDD):
 Prioridad: Media.
 Story points: 3.
 
+
+---
+
+## US-35. Recibir notificaciones por correo electrónico sobre tareas prioritarias.
+“Como Usuario, quiero recibir notificaciones por correo electrónico cuando una tarea prioritaria tenga un vencimiento próximo, para actuar a tiempo y evitar incumplimientos.”
+
+Criterios de aceptación (Gherkin / BDD):
+* Dado que existe una tarea prioritaria con fecha de vencimiento próxima, cuando se alcanza el plazo configurado para la notificación, entonces el sistema envía automáticamente un correo electrónico al usuario responsable.
+* Dado que la tarea posee un responsable asignado, cuando se genera la notificación, entonces el correo contiene la información relevante de la tarea y su fecha de vencimiento.
+* Dado que una tarea prioritaria ya fue completada, cuando se ejecuta el proceso de notificación, entonces el sistema no envía correos electrónicos relacionados con dicha tarea.
+* Dado que un usuario recibe una notificación por correo, cuando consulta la información enviada, entonces puede identificar correctamente la tarea pendiente y su vencimiento.
+
+Prioridad: Alta.
+Story points: 5.
+
+---
+
+## US-36. Recibir notificaciones móviles sobre tareas prioritarias.
+“Como Usuario, quiero recibir notificaciones en mi dispositivo móvil cuando una tarea prioritaria tenga un vencimiento próximo, para mantenerme informado aun cuando no me encuentre utilizando la aplicación.”
+
+Criterios de aceptación (Gherkin / BDD):
+* Dado que existe una tarea prioritaria con fecha de vencimiento próxima, cuando se alcanza el plazo configurado para la notificación, entonces el sistema envía una notificación push al dispositivo del usuario responsable.
+* Dado que la tarea posee un responsable asignado, cuando se genera la notificación, entonces el mensaje incluye información suficiente para identificar la tarea y su fecha de vencimiento.
+* Dado que una tarea prioritaria ya fue completada, cuando se ejecuta el proceso de notificación, entonces el sistema no envía notificaciones relacionadas con dicha tarea.
+* Dado que el usuario recibe una notificación push, cuando la visualiza en su dispositivo, entonces puede identificar correctamente la tarea pendiente y su nivel de prioridad.
+
+Prioridad: Media.
+Story points: 8.
+
+---
+
+## US-37. Gestionar roles y permisos avanzados.
+“Como Administrador, quiero disponer de mayor variedad en el sistema de roles con permisos diferenciados (equipo comercial, ejecutivos de cuentas, personal de mesa de entrada), para adaptar el sistema a la estructura y responsabilidades específicas de cada equipo de trabajo.”
+
+Criterios de aceptación (Gherkin / BDD):
+* Dado que existen distintos roles configurados en el sistema, cuando un usuario inicia sesión, entonces el sistema aplica los permisos correspondientes a su rol.
+* Dado que un usuario intenta acceder a una funcionalidad para la cual no posee permisos, cuando realiza la acción, entonces el sistema rechaza el acceso e informa la restricción correspondiente.
+* Dado que un rol posee permisos específicos, cuando el usuario navega por la aplicación, entonces visualiza únicamente las opciones y funcionalidades autorizadas para dicho rol.
+* Dado que un administrador modifica la configuración de roles o permisos, cuando confirma los cambios, entonces el sistema actualiza correctamente los accesos asociados.
+
+Prioridad: Media.
+Story points: 8.
+
+
 ```
