@@ -7,7 +7,7 @@ Aquí se registran todos los acuerdos y avances que el equipo logra con cada spr
 
 ### **Documento inicial del proyecto** ###
 Desde [aquí](https://docs.google.com/document/d/1fRECcmmsum6uZzUrU-YYKPl7DIBUYYHPoSA8BmNgO78/edit?usp=sharing) se puede acceder al documento incial del proyecto (Desarrollo de Software, Módulo Programador web). La documentación específica del sprint 2 se encuentra anexa al mismo.
-Por otro lado, puede visualizarse (aquí)[https://drive.google.com/file/d/1OGUVilQTA-NI5cPBvTVPKy5XEQn4_AUx/view?usp=sharing] una breve demo correspondiente a la 2° sprint review.
+Por otro lado, puede visualizarse [aquí](https://drive.google.com/file/d/1OGUVilQTA-NI5cPBvTVPKy5XEQn4_AUx/view?usp=sharing) una breve demo correspondiente a la 2° sprint review.
 
 ### **Consideraciones del backend** ###
 Se especifican consideraciones del backend [aquí](https://github.com/B-No-es-un-Numero/GestionTotal-BNaN-2026/wiki/Consideraciones-de-backend) , con el fin de explicitar decisiones realizadas en la actual entrega (Programación II, Módulo Programador web).
