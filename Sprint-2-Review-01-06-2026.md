@@ -3,7 +3,7 @@
 Puede visualizarse [aquí](https://drive.google.com/file/d/1OGUVilQTA-NI5cPBvTVPKy5XEQn4_AUx/view?usp=sharing) una breve demo correspondiente a la 2° sprint review.
 
 ## Incremento de funcionalidades:
-**Implementación de registro y login con autenticación jwt* 
+**Implementación de registro y login con autenticación jwt** 
 **Conexión frontend-backend para todos los endpoints**
 **Finalización de las vistas de tareas y empresas.**
 **Formularios reactivos con validaciones básicas para registro y generación/eliminación de empresas, tareas y usuarios.**
