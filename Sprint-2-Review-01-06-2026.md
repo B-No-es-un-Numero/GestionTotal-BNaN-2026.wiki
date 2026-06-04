@@ -1,4 +1,6 @@
 # Sprint 2 Review - 01/06/2026 - Sprint 2 - Equipo completo.
+## Video de la Sprint Review:
+Puede visualizarse (aquí)[https://drive.google.com/file/d/1OGUVilQTA-NI5cPBvTVPKy5XEQn4_AUx/view?usp=sharing] una breve demo correspondiente a la 2° sprint review.
 
 ## Incremento de funcionalidades:
 **Implementación de registro y login con autenticación jwt* 
